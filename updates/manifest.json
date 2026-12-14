@@ -1,10 +1,10 @@
 {
-  "version": 69,
+  "version": 70,
   "encrypted": true,
   "payload": "updates/payload.mgenc",
   "payloadUrl": "https://media.githubusercontent.com/media/vanabruzas-stack/mgburmalda/main/updates/payload.mgenc",
   "installerUrl": "https://media.githubusercontent.com/media/vanabruzas-stack/mgburmalda/main/updates/Muzzle_Graphics_Setup.exe",
-  "notes": "Обновлён раздел Majestic, упрощён каталог модов. Исправлено повторное скачивание обновлений. Для исправления обновлятора установите Setup v69.",
-  "installerSha256": "8c4eb1c764a105cba418fd44c55e67049f0dd2599e9e766e6c115a0c1d354ff7",
+  "notes": "Выбор профиля перенесён в настройки Majestic. Если над каталогом видна панель выбора игры, установите Setup v70.",
+  "installerSha256": "b893d6d97ab99a6ac8ee995c11b4e156988b4c31055d9811891265da44526733",
   "payloadSha256": "a002aff64bde345daf0347c035ec5ae63bcf174bccd60fcb987074dbdddffbf8"
 }
